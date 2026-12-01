@@ -1,0 +1,10 @@
+{
+  "name": "ip-sorter",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node generate.js && node sort.js && node check.js",
+    "generate": "node generate.js",
+    "sort": "node sort.js",
+    "check": "node check.js"
+  }
+}

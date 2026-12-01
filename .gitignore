@@ -1,0 +1,8 @@
+node_modules/
+ips.txt
+sorted.txt
+tmp_gen/
+tmp_sort/
+*.bin
+*.log
+.DS_Store
